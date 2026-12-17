@@ -12,14 +12,11 @@ Lets users who can print topics in a forum print every post in a topic on one pa
 
 ## Screenshots
 
-<table>
-  <tr>
-    <td align="center"><a href="docs/images/screenshots/printallposts-topic-tools.png"><img src="docs/images/screenshots/printallposts-topic-tools.png" width="440" height="79" alt="The Print all link in the Topic tools menu, under Print view"></a><br>Print all in the Topic tools menu</td>
-    <td align="center"><a href="docs/images/screenshots/printallposts-print.png"><img src="docs/images/screenshots/printallposts-print.png" width="440" height="226" alt="The print page showing all four posts of a topic that spans two pages"></a><br>Every post on one printable page</td>
-  </tr>
-</table>
+<a href="docs/images/screenshots/printallposts-topic-tools.png"><img src="docs/images/screenshots/printallposts-topic-tools.png" alt="The Print all link in the Topic tools menu, under Print view" width="640" height="115"></a>
 
-Click a screenshot for the full size.
+<a href="docs/images/screenshots/printallposts-print.png"><img src="docs/images/screenshots/printallposts-print.png" alt="The print page showing all four posts of a topic that spans two pages" width="640" height="329"></a>
+
+More, with captions: [all screenshots](docs/images/screenshots/README.md).
 
 ## Requirements
 
